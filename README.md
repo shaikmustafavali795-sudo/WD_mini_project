@@ -1,5 +1,5 @@
 # WD_mini_project
-Name: Shaik Mustafavali
-Roll no: 26000978
-Group: CSM
-Section: 2
+1.Name: Shaik Mustafavali
+2.Roll no: 26000978
+3.Group: CSM
+4.Section: 2
